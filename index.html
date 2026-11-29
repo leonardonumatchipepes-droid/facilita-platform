@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b5b49">
+  <meta name="description" content="FACILITA — serviços, educação, oportunidades e soluções num só lugar. A vida fica mais fácil.">
+  <title>FACILITA — A vida fica mais fácil</title>
+  <style>
+    :root{--green:#0b5b49;--green2:#13856a;--gold:#e5b84b;--ink:#17352e;--muted:#667a73;--bg:#f4f8f6;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:rgba(255,255,255,.96);border-bottom:1px solid #e5eeea;position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;font-size:1.45rem;letter-spacing:-.06em;color:var(--green)}.brand span{color:var(--gold)}
+    nav{display:flex;align-items:center;gap:22px;font-size:.92rem;color:#48635a}nav a:hover{color:var(--green)}
+    .btn{border:0;border-radius:999px;padding:12px 19px;font-weight:750;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+    .btn-primary{background:var(--green);color:white}.btn-outline{background:white;color:var(--green);border:1px solid #cbdcd5}
+    .hero{padding:76px 0 64px;background:radial-gradient(circle at 85% 15%,#d8eee5 0,transparent 32%),linear-gradient(135deg,#eff8f3,#fff 65%)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}.eyebrow{color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:.13em;font-size:.76rem}
+    h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.02;letter-spacing:-.065em;margin:15px 0 20px;color:#123d32}h1 em{font-style:normal;color:var(--green2)}
+    .lead{font-size:1.12rem;line-height:1.7;color:#597068;max-width:610px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .hero-panel{background:var(--green);color:white;border-radius:28px;padding:30px;box-shadow:0 24px 60px #0b5b4926}.hero-panel h2{font-size:1.4rem;margin:0 0 10px}.hero-panel p{color:#d7e9e2;line-height:1.6}.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+    .quick{background:#ffffff17;border:1px solid #ffffff24;border-radius:16px;padding:16px}.quick strong{display:block;font-size:1.35rem}.quick small{color:#d7e9e2}
+    section{padding:58px 0}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:25px}.section-head h2{font-size:2rem;letter-spacing:-.045em;margin:7px 0}.section-head p{color:var(--muted);margin:0}
+    .search{display:flex;gap:10px;background:white;border:1px solid #dce9e3;padding:8px;border-radius:16px;max-width:610px;margin:24px 0 0}.search input{border:0;outline:0;flex:1;min-width:0;padding:9px 12px;font:inherit}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:white;border:1px solid #e1ebe6;border-radius:20px;padding:22px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 16px 35px #17352e0d}.ico{width:44px;height:44px;border-radius:14px;background:#eaf5ef;display:grid;place-items:center;font-size:1.35rem}.card h3{margin:15px 0 7px}.card p{color:var(--muted);line-height:1.55;margin:0 0 15px;font-size:.94rem}.card a{font-weight:800;color:var(--green2);font-size:.9rem}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.project{background:white;border:1px solid #e1ebe6;border-radius:16px;padding:17px;display:flex;align-items:center;gap:14px}.project .ico{flex:none}.project p{margin:4px 0 0;color:var(--muted);font-size:.86rem}
+    .notice{margin-top:22px;padding:15px 17px;border-radius:14px;background:#fff8e8;border:1px solid #f2dfae;color:#755c1c;font-size:.9rem;line-height:1.5}
+    footer{background:#103f34;color:#e6f2ed;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{color:#bcd4ca;margin:7px 0 0;font-size:.9rem}
+    .empty{display:none;color:var(--muted);padding:18px}.pill{display:inline-block;background:#e9f4ef;color:var(--green);font-size:.75rem;font-weight:800;border-radius:999px;padding:5px 9px}
+    @media(max-width:760px){nav{display:none}.hero{padding:52px 0}.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.section-head{display:block}.project-grid{grid-template-columns:1fr}}
+    @media(max-width:480px){.cards{grid-template-columns:1fr}.search{flex-direction:column}.search .btn{width:100%}.hero-panel{padding:23px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">FACILITA<span>.</span></a><nav><a href="#solucoes">Soluções</a><a href="#projectos">Projectos</a><a href="#sobre">Sobre</a></nav><a class="btn btn-primary" href="#solucoes">Explorar <span aria-hidden="true">↗</span></a></div></header>
+<main>
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Uma plataforma, muitas possibilidades</div><h1>A vida fica <em>mais fácil.</em></h1><p class="lead">Encontre serviços, aprenda, descubra oportunidades e aceda a soluções digitais num único espaço. O FACILITA aproxima pessoas, profissionais, organizações e projectos.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#solucoes">Começar a explorar</a><a class="btn btn-outline" href="#projectos">Conhecer os projectos</a></div>
+      <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="O que procura hoje? (ex.: educação, serviços…)" aria-label="Pesquisar soluções"><button class="btn btn-primary" type="submit">Pesquisar</button></form>
+    </div>
+    <aside class="hero-panel"><span class="pill">FACILITA • plataforma digital</span><h2>As suas soluções, mais perto.</h2><p>Uma experiência simples para descobrir recursos e ligar-se a serviços e iniciativas relevantes.</p><div class="quick-grid"><div class="quick"><strong>01</strong><small>Descobrir</small></div><div class="quick"><strong>02</strong><small>Aprender</small></div><div class="quick"><strong>03</strong><small>Conectar</small></div><div class="quick"><strong>04</strong><small>Avançar</small></div></div></aside>
+  </div></section>
+  <section id="solucoes"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Explore</div><h2>Soluções para o seu dia-a-dia</h2><p>Escolha uma área para começar.</p></div></div>
+    <div class="cards" id="solutionCards">
+      <article class="card" data-tags="serviços profissionais empresas mercado"><div class="ico">🧰</div><h3>Serviços</h3><p>Descubra serviços, profissionais e soluções para necessidades pessoais ou empresariais.</p><a href="#projectos">Explorar serviços →</a></article>
+      <article class="card" data-tags="educação escola aprendizagem livros"><div class="ico">📚</div><h3>Educação</h3><p>Recursos de aprendizagem, ferramentas educativas e apoio ao estudo.</p><a href="#projectos">Explorar educação →</a></article>
+      <article class="card" data-tags="oportunidades bolsas formação emprego"><div class="ico">🌍</div><h3>Oportunidades</h3><p>Descubra bolsas, formação, concursos e oportunidades de desenvolvimento.</p><a href="#projectos">Ver oportunidades →</a></article>
+      <article class="card" data-tags="finanças dinheiro orçamento literacia"><div class="ico">💳</div><h3>Finanças</h3><p>Ferramentas e conteúdos para organização e literacia financeira.</p><a href="#projectos">Ver ferramentas →</a></article>
+      <article class="card" data-tags="inteligência artificial ia tecnologia"><div class="ico">🤖</div><h3>Inteligência Artificial</h3><p>Assistentes e ferramentas digitais para apoiar tarefas e aprendizagem.</p><a href="#projectos">Conhecer soluções →</a></article>
+      <article class="card" data-tags="impacto social comunidade inclusão solidariedade"><div class="ico">🤝</div><h3>Impacto Social</h3><p>Iniciativas de inclusão, cidadania, solidariedade e desenvolvimento comunitário.</p><a href="#projectos">Ver iniciativas →</a></article>
+    </div><p class="empty" id="emptyState">Não encontrámos uma área correspondente. Experimente outra palavra.</p>
+  </div></section>
+  <section id="projectos" style="background:#edf5f1"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Ecossistema</div><h2>Projectos integrados no universo FACILITA</h2><p>Cada iniciativa mantém a sua identidade e evolução própria.</p></div></div>
+    <div class="project-grid">
+      <article class="project"><div class="ico">🏫</div><div><strong>Menongue Educa</strong><p>Plataforma de apoio à educação.</p></div></article>
+      <article class="project"><div class="ico">🧠</div><div><strong>VUNONGUE IA</strong><p>Assistente inteligente para aprendizagem.</p></div></article>
+      <article class="project"><div class="ico">➗</div><div><strong>Math Fácil</strong><p>Aprendizagem e prática da Matemática.</p></div></article>
+      <article class="project"><div class="ico">🌐</div><div><strong>Educa4Everyone</strong><p>Educação acessível e inclusiva.</p></div></article>
+      <article class="project"><div class="ico">🚀</div><div><strong>MWANA IA</strong><p>Inovação e apoio educativo para jovens.</p></div></article>
+      <article class="project"><div class="ico">💡</div><div><strong>Finança Inteligente</strong><p>Literacia e organização financeira.</p></div></article>
+      <article class="project"><div class="ico">🌱</div><div><strong>KUMONA SAPI</strong><p>Iniciativa de conhecimento e desenvolvimento.</p></div></article>
+      <article class="project"><div class="ico">🇦🇴</div><div><strong>Tuye Angola Oficial</strong><p>Conteúdos e iniciativas sobre Angola.</p></div></article>
+      <article class="project"><div class="ico">🧭</div><div><strong>Ngolakassupe</strong><p>Projecto do ecossistema digital.</p></div></article>
+      <article class="project"><div class="ico">❤️</div><div><strong>Projecto Vida Digna</strong><p>Dignidade, inclusão e solidariedade.</p></div></article>
+    </div>
+    <div class="notice"><strong>Nota de transparência:</strong> esta página inicial é a primeira camada de apresentação. A autenticação, pagamentos, mensagens, assistente IA e integrações com plataformas externas só devem ser activados depois da configuração segura dos respectivos serviços e da validação das permissões. Não são simulados como se já estivessem operacionais.</div>
+  </div></section>
+  <section id="sobre"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Sobre o FACILITA</div><h2>Um ecossistema conectado, construído por etapas.</h2><p>O objectivo é simplificar o acesso a serviços, conhecimento e oportunidades, com uma experiência acessível em dispositivos móveis e computadores.</p></div></div><a class="btn btn-primary" href="#solucoes">Explorar a plataforma</a></div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="brand" href="#" style="color:white">FACILITA<span>.</span></a><p>A vida fica mais fácil.</p></div><p>© <span id="year"></span> FACILITA. Todos os direitos reservados.</p></div></footer>
+<script>
+  const form=document.getElementById('searchForm'),input=document.getElementById('searchInput'),cards=[...document.querySelectorAll('#solutionCards .card')],empty=document.getElementById('emptyState');
+  form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLocaleLowerCase('pt');let shown=0;cards.forEach(card=>{const hay=(card.innerText+' '+card.dataset.tags).toLocaleLowerCase('pt');const match=!q||hay.includes(q);card.style.display=match?'':'none';if(match)shown++});empty.style.display=shown?'none':'block';document.getElementById('solucoes').scrollIntoView({behavior:'smooth'});});
+  input.addEventListener('input',()=>{if(!input.value.trim()){cards.forEach(c=>c.style.display='');empty.style.display='none'}});
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
