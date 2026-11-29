@@ -1,0 +1,12 @@
+{
+  "name": "FACILITA — A vida fica mais fácil",
+  "short_name": "FACILITA",
+  "description": "Serviços, educação, oportunidades e comunidade num só lugar.",
+  "lang": "pt-AO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#0b5b49",
+  "icons": []
+}
