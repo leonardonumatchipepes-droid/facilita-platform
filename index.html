@@ -2,7 +2,7 @@
 <html lang="pt-AO">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b5b49">
-<meta name="description" content="FACILITA — A vida fica mais fácil. Serviços, educação, oportunidades e comunidade.">
+<meta name="description" content="FACILITA — A vida fica mais fácil. Serviços, educação, oportunidades e comunidade."><link rel="manifest" href="./manifest.webmanifest">
 <title>FACILITA — A vida fica mais fácil</title>
 <style>
 :root{--g:#0b5b49;--g2:#13856a;--gold:#e5b84b;--ink:#17352e;--muted:#667a73;--bg:#f3f7f5;--line:#dfe9e4;--white:#fff;--red:#a63d3d}
@@ -76,6 +76,6 @@ $('#searchBtn').onclick=()=>{$('#serviceSearch').value=$('#globalSearch').value;
 ['serviceSearch','categoryFilter','provinceFilter'].forEach(s=>$('#'+s).addEventListener('input',render));
 document.addEventListener('click',e=>{const fav=e.target.closest('[data-fav]'),req=e.target.closest('[data-request]'),del=e.target.closest('[data-delete]');if(fav){const k=fav.dataset.fav;db.favorites=db.favorites.includes(k)?db.favorites.filter(x=>x!==k):[...db.favorites,k];save();toast('Favoritos actualizados.')}if(req){const x=db.listings.find(a=>a.id===req.dataset.request);if(x){$('#requestForm [name=category]').value=x.category;$('#requestForm [name=details]').value='Tenho interesse no serviço: '+x.title;$('#requestForm [name=location]').value=x.location;location.hash='#pedidos';toast('Preencha os seus dados para enviar o pedido.')}}if(del){db.listings=db.listings.filter(x=>x.id!==del.dataset.delete);db.favorites=db.favorites.filter(x=>x!==del.dataset.delete);save();toast('Publicação removida do dispositivo.')}});
 $('#exportData').onclick=()=>{const blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='facilita-dados.json';a.click();URL.revokeObjectURL(a.href)};
-$('#addListingTop').onclick=()=>location.hash='#publicar';$('#year').textContent=new Date().getFullYear();render();
+$('#addListingTop').onclick=()=>location.hash='#publicar';$('#year').textContent=new Date().getFullYear();render();\nif('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
 </script>
 </body></html>
