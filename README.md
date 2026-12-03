@@ -16,12 +16,17 @@ Portal/PWA para descoberta de serviços, pedidos, projectos educativos, oportuni
 
 **Limite actual:** os dados de demonstração ficam apenas no armazenamento local do navegador. Não são sincronizados entre dispositivos nem partilhados com outros utilizadores.
 
+## Directório do ecossistema
+
+A página `projectos.html` apresenta os projectos identificados, com pesquisa por nome/tema e filtro por área. As ligações externas só são mostradas quando existe um repositório público localizado; iniciativas sem ligação técnica confirmada são identificadas como tal, sem botões fictícios. O directório preserva a autonomia dos projectos e exclui o DMEM Digital.
+
 ## Executar
 
 1. Clone/descarregue o repositório.
 2. Sirva os ficheiros por HTTPS ou localhost (por exemplo, Live Server).
 3. Abra `index.html`.
 4. Teste publicações, pedidos e favoritos no mesmo navegador.
+5. Abra `projectos.html` ou seleccione **Ecossistema** na navegação para pesquisar o directório de projectos.
 
 ## Activar Supabase
 
